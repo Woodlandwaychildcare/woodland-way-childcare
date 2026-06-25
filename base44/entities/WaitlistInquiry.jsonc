@@ -1,0 +1,51 @@
+{
+  "name": "WaitlistInquiry",
+  "type": "object",
+  "properties": {
+    "parent_name": {
+      "type": "string",
+      "title": "Parent/Guardian Name"
+    },
+    "email": {
+      "type": "string",
+      "title": "Email Address"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone Number"
+    },
+    "child_name": {
+      "type": "string",
+      "title": "Child's Name"
+    },
+    "child_age": {
+      "type": "number",
+      "title": "Child's Age"
+    },
+    "desired_start_date": {
+      "type": "string",
+      "title": "Desired Start Date"
+    },
+    "message": {
+      "type": "string",
+      "title": "Additional Message"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "contacted",
+        "enrolled",
+        "declined"
+      ],
+      "default": "new",
+      "title": "Status"
+    }
+  },
+  "required": [
+    "parent_name",
+    "email",
+    "child_name",
+    "child_age"
+  ]
+}
